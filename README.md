@@ -88,3 +88,23 @@ layout: default
   </div>
 </article>
 
+.gitignore
+
+# Jekyll & GitHub Pages
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Ruby / Bundler
+vendor/
+.bundle/
+Gemfile.lock
+
+# Node.js (if you add npm/yarn later)
+node_modules/
+
+# macOS / Linux / Windows system files
+.DS_Store
+Thumbs.db
+
