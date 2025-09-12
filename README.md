@@ -16,63 +16,6 @@ theme: jekyll-theme-minimal
 title: Focus's Homepage
 description: Bookmark this to keep an eye on my project updates!
 
-title: Home
----
-
-# Welcome to My Blog
-Here you’ll find my latest posts.
-
-<ul>
-  {% for post in site.posts %}
-    <li>
-      <a href="{{ post.url }}">{{ post.title }}</a> - {{ post.date | date: "%B %d, %Y" }}
-    </li>
-  {% endfor %}
-</ul>
-
-title: "Welcome to My Blog"
-date: 2025-09-13
-author: Focus
-tags: [intro, jekyll, yaml]
----
-This is my very first blog post using Jekyll and YAML front matter!
-
-I’m learning how layouts and metadata connect to my site.
-
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  <title>{{ page.title }} | {{ site.title }}</title>
-</head>
-<body>
-  <header>
-    <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
-    <p>{{ site.description }}</p>
-    <hr>
-  </header>
-
-  <main>
-    {{ content }}
-  </main>
-
-  <footer>
-    <hr>
-    <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</p>
-  </footer>
-</body>
-</html>
-
----
-<article>
-  <h2>{{ page.title }}</h2>
-  <p><em>Published on {{ page.date | date: "%B %d, %Y" }} by {{ page.author }}</em></p>
-
-  <div>
-    {{ content }}
-  </div>
-</article>
-
 # Jekyll & GitHub Pages
 
 _site/
@@ -85,7 +28,7 @@ vendor/
 .bundle/
 Gemfile.lock
 
-# Node.js (if you add npm/yarn later)
+# Node.js 
 node_modules/
 
 # macOS / Linux / Windows system files
