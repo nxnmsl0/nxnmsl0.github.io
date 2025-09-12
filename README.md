@@ -16,7 +16,6 @@ theme: jekyll-theme-minimal
 title: Focus's Homepage
 description: Bookmark this to keep an eye on my project updates!
 
-layout: default
 title: Home
 ---
 
@@ -31,7 +30,6 @@ Here you’ll find my latest posts.
   {% endfor %}
 </ul>
 
-layout: post
 title: "Welcome to My Blog"
 date: 2025-09-13
 author: Focus
@@ -65,8 +63,6 @@ I’m learning how layouts and metadata connect to my site.
 </body>
 </html>
 
----
-layout: default
 ---
 <article>
   <h2>{{ page.title }}</h2>
